@@ -1,0 +1,141 @@
+*   {
+    text-decoration: none;
+    margin: 0px;
+    padding: 0px;
+}
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'comic sans ms';
+}
+.wrapper {
+    width: 1001px;
+    margin: auto;
+    position: relative;
+}
+.logo a {
+    font-size: 20px;
+    font-family: 'comic sans ms';
+    font-weight: 800;
+    color: #3B4953;
+    float: left;
+}
+.menu {
+    float: right;
+}
+nav {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    line-height: 80px;
+    position: sticky;
+    position: -webkit-sticky;
+    top: 0px;
+    background-color: #EFF6FF;
+    z-index: 1;
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+nav ul li {
+    float: left;
+}
+nav ul li a {
+    color: #411ab7;
+    font-weight: bold;
+    text-align: center;
+    padding: 0px 16px 0px 16px;
+    text-decoration: none;
+}
+nav ul li a:hover {
+    text-decoration: underline;
+}
+section {
+    margin: 0px;
+    display: flex;
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+.kolom {
+    margin-top: 50px;
+    margin-bottom: 0px;
+}
+h2 {
+    font-family: 'comic sans ms';
+    font-weight: 700;
+    font-size: 45px;
+    margin-bottom: 30px;
+    color: #411ab7;
+}
+.gambar1 {
+    margin-top: 0px;
+    width: 350pxpx;
+    height: 370px;
+    border-radius: 30px;
+}
+a.bttn-one {
+    background: #0F172A;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding: 10px 15px 10px 15px;
+    color: aliceblue;
+    cursor: pointer;
+    font-weight: bold;
+}
+a.bttn-one:hover {
+    background: #38BDF8;
+    text-decoration: none;
+}
+a.bttn-two {
+    background: #0F172A;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding: 10px 20px 10px 20px;
+    color: aliceblue;
+    cursor: pointer;
+    font-weight: bold;
+}
+p {
+    margin: 10px 0px 10px 0px;
+    padding: 10px 0px 10px 0px;
+}
+a.bttn-two:hover {
+    background: #38BDF8;
+    text-decoration: none;
+}
+.gambar2 {
+    margin-top: 5px;
+    width: auto;
+    height: 350px;
+    border-radius: 50%;
+}
+.gambar3 {
+    margin-top: 0px;
+    width: 500px;
+    height: auto;
+    border-radius: 30px;
+}
+.gambar4 {
+    margin-top: 5px;
+    width: auto;
+    height: 320px;
+    border-radius: 50%;
+}
+.contact {
+    background: #90AB8B;
+    padding: 30px 0px 30px 0px ;
+}
+.footer {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+}
+.footer-section {
+    width: 20%;
+    margin: 0px auto;
+}
